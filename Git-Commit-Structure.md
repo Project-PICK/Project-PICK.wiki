@@ -11,7 +11,9 @@
 
 ### Examples:
 * ```
-  feat(shopping cart): adding the amazing button
+  feat(shopping cart): adding the amazing button 
+  
+  closes #2 
   ```
 * ```
   fix: add missing parameter to service call
