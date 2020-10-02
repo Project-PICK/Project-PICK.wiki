@@ -12,12 +12,13 @@
 
 - Search for initial DB
 
-
+***
 
 
 ## 9/11/20
 *Meeting cancelled*
 
+***
 
 ## 9/18/20
 - Team Github setup
@@ -30,7 +31,7 @@
 
 - Initial Winforms project pushed to repo
 
-
+***
 
 ## 9/25/20
 - Github pull-request structure(more info on README.md)
@@ -49,3 +50,20 @@
 - Data is on backend, not front end
 
 - Team leader made sure everyone can load the GitHub repo and run it on Visual Studio
+
+***
+
+## 10/02/20
+
+
+***
+
+## 10/09/20
+
+
+***
+## 10/16/20
+
+
+***
+
