@@ -36,7 +36,7 @@
 - Github pull-request structure(more info on README.md)
 
 - Create a function which allows 1 pic->1 box
-- - Next steps: folders into boxes
+  - Next steps: folders into boxes
 
 - Creating of development branch (possibly in the future)
 
