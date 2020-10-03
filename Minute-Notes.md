@@ -55,6 +55,12 @@
 
 ## 10/02/20
 
+- Think about scroll box enhancement for "Chose Learning Sections"
+   - Future enhancements: video component in box that can be on the web, http request?
+
+- Finish creating page that works w basic idea of pic/labels/pic boxes
+   - Later be able to change those pic boxes
+
 
 ***
 
