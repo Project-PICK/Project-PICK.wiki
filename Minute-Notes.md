@@ -63,7 +63,24 @@
 
 
 ***
+## 10/07/20
+## 📝:
+- SQLite(we need a data design)
+   - (keeping track of user (main database object)
+   - (user will have ref to every ans they ans)
+   - (user will login and first question will be displayed, program will 
+create random questions(random pull on pic from random folder)
 
+   - Show pic from artist
+   - Go through different painting
+
+
+   - Once randomly generated go back to same question
+   - Once we randomly generate the question, record the question(picture and array of every distractor)
+- Philip: Create initial flow chart (login->this window->...)
+
+
+***
 ## 10/09/20
 
 
