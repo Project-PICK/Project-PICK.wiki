@@ -55,6 +55,29 @@ git push
 
 ***
 
+## Create a new repository on the command line
+
+```
+echo "# pipetest" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/ptoulino/pipetest.git
+git push -u origin main
+```
+
+***
+## Push an existing repository from the command line
+
+```
+git remote add origin https://github.com/ptoulino/pipetest.git
+git branch -M main
+git push -u origin main
+```
+
+***
+
 
 
 + [More information on Git](https://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html) 
