@@ -66,7 +66,7 @@
 ## 10/07/20
 ## 📝:
 - SQLite(we need a data design)
-   - (keeping track of user (main database object)
+   - (keeping track of user (main database object))
    - (user will have ref to every ans they ans)
    - (user will login and first question will be displayed, program will 
 create random questions(random pull on pic from random folder)
