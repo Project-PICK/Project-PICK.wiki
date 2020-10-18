@@ -1,5 +1,11 @@
 ## 🤚Git Workflow Checklist
 ## Initial Steps:
+
+### As of October 2020 PUSH TO DEVELOP!
+
+
+
+
 > - [✅] **Fork** the project repository into your personal Github
 
 <img width="290" alt="Screen Shot 2020-09-25 at 9 51 29 PM" src="https://user-images.githubusercontent.com/68033681/94330477-f123c380-ff79-11ea-9ab6-8a793eb6277b.png">
