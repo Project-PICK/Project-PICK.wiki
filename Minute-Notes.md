@@ -85,7 +85,25 @@ create random questions(random pull on pic from random folder)
 
 
 ***
-## 10/16/20
+## 10/25/20
+- Choose trainer page status bar
+   - user name?
+
+
+
+- password
+   - create bubbles instead of letters
+
+
+- create a single menu bar
+   - duplicated menu bar to copy paste into every form
+
+
+- user dashboard page
+   - display link to every question?
+- Stats that are going to plan out
+- Stats broken down by training
+- How many question were asked..right/wrong
 
 
 ***
